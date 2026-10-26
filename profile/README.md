@@ -18,7 +18,7 @@ Orchords builds software, social products, developer tooling, security tooling, 
 
 ### OAI-2.0
 
-[**OAI-2.0**](https://github.com/ORCHORDS-LCC/OAI-2.0) is a public architecture and research workspace for a next-generation coding agent focused on:
+[**OAI-2.0**](https://github.com/ORCHORDS-LCC/OAI-2.0-Mini-Orchestrated-Autonomous-Intelligence.) is a public architecture and research workspace for a next-generation coding agent focused on:
 
 - native dynamic tool calling;
 - code + vision reasoning;
@@ -31,7 +31,23 @@ Orchords builds software, social products, developer tooling, security tooling, 
 
 The project is currently **PROPOSED / RESEARCH** unless a capability is explicitly marked otherwise.
 
-⭐ **Star OAI-2.0:** https://github.com/ORCHORDS-LCC/OAI-2.0
+⭐ **Star OAI-2.0:** https://github.com/ORCHORDS-LCC/OAI-2.0-Mini-Orchestrated-Autonomous-Intelligence.
+
+### Documentation
+
+[**docs**](https://github.com/ORCHORDS-LCC/docs) is the public ORCHORDS
+documentation corpus: governance, security, engineering, compliance and
+standards, published as public expectations with per-document review
+metadata.
+
+- [Documentation](https://github.com/ORCHORDS-LCC/docs)
+- [Contributing](https://github.com/ORCHORDS-LCC/docs/blob/main/CONTRIBUTING.md)
+- [Security policy](https://github.com/ORCHORDS-LCC/docs/blob/main/SECURITY.md)
+- [Support](https://github.com/ORCHORDS-LCC/docs/blob/main/docs/reference/SUPPORT.md)
+- [Citation](https://github.com/ORCHORDS-LCC/docs/blob/main/docs/reference/CITATION.cff)
+- DOI: [10.5281/zenodo.22109314](https://doi.org/10.5281/zenodo.22109314)
+
+⭐ **Star docs:** https://github.com/ORCHORDS-LCC/docs
 
 ## Current Orchords Products
 
@@ -91,9 +107,9 @@ Public contributions, architecture discussions, documentation improvements, and 
 
 For OAI-2.0:
 
-- [Contributing](https://github.com/ORCHORDS-LCC/OAI-2.0/blob/main/CONTRIBUTING.md)
-- [Architecture docs](https://github.com/ORCHORDS-LCC/OAI-2.0/tree/main/docs/agent-architecture)
-- [Branding](https://github.com/ORCHORDS-LCC/OAI-2.0/blob/main/BRANDING.md)
+- [Contributing](https://github.com/ORCHORDS-LCC/OAI-2.0-Mini-Orchestrated-Autonomous-Intelligence./blob/main/CONTRIBUTING.md)
+- [Architecture docs](https://github.com/ORCHORDS-LCC/OAI-2.0-Mini-Orchestrated-Autonomous-Intelligence./tree/main/docs/agent-architecture)
+- [Branding](https://github.com/ORCHORDS-LCC/OAI-2.0-Mini-Orchestrated-Autonomous-Intelligence./blob/main/BRANDING.md)
 
 Please do not publish credentials, private endpoints, customer information, sensitive training sources, or private operational details.
 
@@ -104,7 +120,7 @@ Licenses are repository-specific.
 **OAI-2.0 is non-commercial use only.**  
 Read its current license before using or redistributing the project:
 
-https://github.com/ORCHORDS-LCC/OAI-2.0/blob/main/LICENSE
+https://github.com/ORCHORDS-LCC/OAI-2.0-Mini-Orchestrated-Autonomous-Intelligence./blob/main/LICENSE
 
 Do not assume one ORCHORDS repository's license applies to another.
 
