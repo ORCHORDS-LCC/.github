@@ -1,143 +1,107 @@
+<!--
+  ORCHORDS organization profile
+  Keep this page company-wide. Do not list individual products, projects,
+  repositories, roadmap items, or temporary launch/status announcements here.
+-->
+
 <p align="center">
   <img src="./assets/orchords-banner.jpg" width="1080" alt="ORCHORDS — BUILD DIFFERENT.">
 </p>
 
-> **ORCHORDS — BUILD DIFFERENT.**
+<h1 align="center">ORCHORDS</h1>
 
-⭐ If you like what ORCHORDS-LCC is building or find our public engineering and research useful, **star the repositories that interest you**. Stars help more people discover the work and show us which public projects are useful to the community.
+<p align="center"><strong>BUILD DIFFERENT.</strong></p>
 
-## About Us
+<p align="center">
+  Independent software engineering · Research · Digital products
+</p>
 
-**ORCHORDS-LCC** is a public engineering and research organization associated with **Orchords**, an independent, remote-first software studio founded in 2025.
+<p align="center">
+  <a href="https://orchords.com/">Website</a> ·
+  <a href="mailto:crm@orchords.com">Contact</a> ·
+  <a href="https://github.com/ORCHORDS-LCC">GitHub</a>
+</p>
 
-Orchords builds software, social products, developer tooling, security tooling, infrastructure, and AI-related research. Public claims are kept tied to current, supportable facts rather than launch promises.
+---
 
-🌐 **Website:** https://orchords.com/
+## Who We Are
 
-## Public Work
+**ORCHORDS** is an independent software engineering and research organization building thoughtful digital products and practical technology.
 
-### OAI-2.0
+We bring together product thinking, software engineering, applied research, and systems design to solve meaningful problems. Our work spans the full development lifecycle: from understanding a problem and exploring an approach to implementation, verification, delivery, and ongoing improvement.
 
-[**OAI-2.0**](https://github.com/ORCHORDS-LCC/OAI-2.0-Mini-Orchestrated-Autonomous-Intelligence.) is a public architecture and research workspace for a next-generation coding agent focused on:
+We value substance over hype. We aim to communicate clearly about what is available, what is being tested, and what remains exploratory.
 
-- native dynamic tool calling;
-- code + vision reasoning;
-- UI/UX testing and visual debugging;
-- adaptive **FURIOUS / DEEP / SWARM** reasoning;
-- native multi-agent orchestration;
-- portable IDE and agent-host integration;
-- evidence-driven verification;
-- compact, fast local execution.
+## What We Do
 
-The project is currently **PROPOSED / RESEARCH** unless a capability is explicitly marked otherwise.
+Our areas of work include:
 
-⭐ **Star OAI-2.0:** https://github.com/ORCHORDS-LCC/OAI-2.0-Mini-Orchestrated-Autonomous-Intelligence.
+- **Software Engineering** — designing, building, testing, and maintaining dependable software.
+- **Digital Products** — turning real user and business needs into useful, accessible experiences.
+- **Artificial Intelligence** — exploring practical AI systems, model integration, agentic workflows, and applied research.
+- **Developer Technology** — improving the tools, workflows, and infrastructure used to build and operate software.
+- **Infrastructure & Systems** — engineering scalable, observable, and maintainable technical foundations.
+- **Security Engineering** — strengthening software through secure design, defensive engineering, and verification.
+- **Research & Experimentation** — investigating ideas through prototypes, benchmarks, reproducible tests, and published findings.
 
-### Documentation
+These are areas of capability and interest, not a claim that every initiative is a released or production-ready service.
 
-[**docs**](https://github.com/ORCHORDS-LCC/docs) is the public ORCHORDS
-documentation corpus: governance, security, engineering, compliance and
-standards, published as public expectations with per-document review
-metadata.
+## How We Work
 
-- [Documentation](https://github.com/ORCHORDS-LCC/docs)
-- [Contributing](https://github.com/ORCHORDS-LCC/docs/blob/main/CONTRIBUTING.md)
-- [Security policy](https://github.com/ORCHORDS-LCC/docs/blob/main/SECURITY.md)
-- [Support](https://github.com/ORCHORDS-LCC/docs/blob/main/docs/reference/SUPPORT.md)
-- [Citation](https://github.com/ORCHORDS-LCC/docs/blob/main/docs/reference/CITATION.cff)
-- DOI: [10.5281/zenodo.22109314](https://doi.org/10.5281/zenodo.22109314)
+We believe good engineering should be understandable, testable, and accountable.
 
-⭐ **Star docs:** https://github.com/ORCHORDS-LCC/docs
+Our working principles:
 
-## Current Orchords Products
+1. **Evidence before claims.** Distinguish verified results from estimates, hypotheses, and aspirations.
+2. **Quality by design.** Consider reliability, maintainability, accessibility, performance, and security throughout development.
+3. **Security and privacy by default.** Minimize sensitive data, protect credentials, and treat trust as an engineering requirement.
+4. **Open communication.** Document decisions, limitations, known issues, and material changes.
+5. **Practical innovation.** Choose technology because it solves the problem, not because it is fashionable.
+6. **Continuous improvement.** Review outcomes, learn from failures, and improve systems incrementally.
+7. **Responsible technology.** Consider the people, organizations, and environments affected by the systems we build.
 
-The current public Orchords website lists products at different stages:
+## Engineering Quality
 
-- **thewam.app** — active product work;
-- **Orchords Security Scan** — live;
-- **MissionControl** — in development.
+We aim to apply recognized standards and established practices appropriate to each project and its context. This includes attention to:
 
-Product status can change. The current website and each product's own public documentation remain the source of truth.
+- secure development and vulnerability handling;
+- software quality, testing, and maintainability;
+- accessibility and inclusive user experience;
+- privacy and responsible data handling;
+- performance, reliability, and operational readiness;
+- clear documentation, versioning, and change management.
 
-## Engineering Principles
+Standards and compliance claims are made only when their applicability and actual conformance can be demonstrated. A stated engineering objective is not a certification or an assertion of compliance.
 
-We aim to keep public work:
+## Public Work & Open Collaboration
 
-- evidence-backed;
-- testable and reproducible;
-- security-conscious;
-- explicit about what is **IMPLEMENTED**, **EXPERIMENTAL**, **PROPOSED**, or **BLOCKED**;
-- clear about uncertainty and incomplete work;
-- free of credentials, private endpoints, sensitive datasets, and private infrastructure details;
-- documented with diagrams when they improve technical understanding.
+Our public GitHub presence is a place to share engineering, research, documentation, and selected open-source work.
 
-## ⭐ Star Our Repositories
+Each repository is independently maintained and may have its own scope, maturity, contribution rules, support expectations, and license. Please read the documentation and license in the relevant repository before relying on, using, or redistributing its contents.
 
-If a repository helps you, teaches you something, or represents work you want to follow, please give it a star.
+We welcome constructive technical discussion, reproducible bug reports, documentation improvements, and contributions where enabled by the repository.
 
-Why stars matter:
+Before contributing, please review the repository's contribution guidelines and code of conduct, when provided. Keep discussions respectful and focused. Do not publish credentials, private endpoints, personal information, customer data, or other sensitive material.
 
-- they make useful public work easier to discover;
-- they provide a lightweight signal of community interest;
-- they help us see which research and documentation people value;
-- they help other developers find the project.
+## Transparency
 
-Stars are always voluntary. They do not provide special access, commercial rights, or control over project decisions.
+We aim to describe the maturity of our work accurately. Depending on the context, work may be exploratory, experimental, under active development, or released.
 
-## ❤️ Donations & Sponsorship
+Public information should not be interpreted as a guarantee of availability, support, performance, compatibility, or future delivery unless those terms are explicitly documented.
 
-If you want to financially support ORCHORDS public engineering, documentation, research, or open technical work, contact:
+## Support & Security
 
-**crm@orchords.com**
+For general, business, partnership, and organizational enquiries:
 
-We handle donation and sponsorship discussions directly so the purpose, payment method, acknowledgment, and any applicable terms can be confirmed before payment.
+**[crm@orchords.com](mailto:crm@orchords.com)**
 
-Donations or sponsorship **do not automatically provide**:
+For security concerns, please use a repository's published security policy or contact us privately at the address above. Do not disclose exploitable vulnerabilities or sensitive information in public discussions.
 
-- commercial rights to non-commercially licensed projects;
-- control over the roadmap;
-- guaranteed feature implementation;
-- privileged access to private repositories, systems, data, or infrastructure.
+## Connect
 
-Commercial licensing is separate from donations and sponsorship and must be agreed in writing.
-
-## Community & Contributions
-
-Public contributions, architecture discussions, documentation improvements, and reproducible technical feedback are welcome where a repository permits them.
-
-For OAI-2.0:
-
-- [Contributing](https://github.com/ORCHORDS-LCC/OAI-2.0-Mini-Orchestrated-Autonomous-Intelligence./blob/main/CONTRIBUTING.md)
-- [Architecture docs](https://github.com/ORCHORDS-LCC/OAI-2.0-Mini-Orchestrated-Autonomous-Intelligence./tree/main/docs/agent-architecture)
-- [Branding](https://github.com/ORCHORDS-LCC/OAI-2.0-Mini-Orchestrated-Autonomous-Intelligence./blob/main/BRANDING.md)
-
-Please do not publish credentials, private endpoints, customer information, sensitive training sources, or private operational details.
-
-## Licensing
-
-Licenses are repository-specific.
-
-**OAI-2.0 is non-commercial use only.**  
-Read its current license before using or redistributing the project:
-
-https://github.com/ORCHORDS-LCC/OAI-2.0-Mini-Orchestrated-Autonomous-Intelligence./blob/main/LICENSE
-
-Do not assume one ORCHORDS repository's license applies to another.
-
-## Security
-
-Do not publish vulnerabilities, secrets, sandbox escapes, private data, or sensitive operational information in public issues.
-
-**Security and repository contact:**  
-**crm@orchords.com**
-
-## Contact
-
-**General · business · donations · sponsorship · security · licensing**
-
-📧 **crm@orchords.com**  
-🌐 **https://orchords.com/**  
-💻 **https://github.com/ORCHORDS-LCC**
+- **Website:** https://orchords.com/
+- **GitHub:** https://github.com/ORCHORDS-LCC
+- **Email:** crm@orchords.com
 
 ---
 
